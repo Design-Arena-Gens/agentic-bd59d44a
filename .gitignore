@@ -915,3 +915,8 @@ config/database.yml
 *.zip
 
 # ===== END =====
+
+# Allow essential project manifests
+!package.json
+!tsconfig.json
+!.eslintrc.json
